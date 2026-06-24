@@ -2,7 +2,7 @@
 
 Yapay zeka süreç yönetimi (**EvalOps**), **Doğal Dil İşleme (NLP/LLM)** ve backend geliştirme konularında deneyimli bir Yapay Zeka Geliştiricisiyim. Modellerin analizi ve optimizasyonundaki tecrübemi; **Python, Flask, API Entegrasyonları ve Otomasyon araçları (n8n/Make)** ile birleştirerek uçtan uca akıllı iş akışları (AI Automation & Workflows) tasarlıyorum.
 
-Teknik zorlukları aşmaktan keyif alan, siber güvenlik bilincine sahip ve sürekli öğrenmeye odaklanan bir uzman olarak yapay zeka operasyonlarında katma değer sağlamayı hedefliyorum[cite: 1].
+Teknik zorlukları aşmaktan keyif alan, siber güvenlik bilincine sahip ve sürekli öğrenmeye odaklanan bir uzman olarak yapay zeka operasyonlarında katma değer sağlamayı hedefliyorum.
 
 ---
 
